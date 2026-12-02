@@ -71,6 +71,7 @@ Ejercicios y tareas de la asignatura de Programación, ordenados por bloques en 
 |---|---|---|
 | [01-tarea-arrays](07-arrays/01-tarea-arrays/) | `EjerciciosArrays.java` (los 6 ejercicios, "Paso 1" a "Paso 6") | **ARRAYS** |
 | [02-tarea-arrays2](07-arrays/02-tarea-arrays2/) | `EjerciciosArrays2` | **ARRAYS2** |
+| [03-tarea-arrays3](07-arrays/03-tarea-arrays3/) | `EjerciciosArrays3` | **ARRAYS3** |
 
 ### [90-practicas-personales](90-practicas-personales/)
 
